@@ -103,7 +103,7 @@ The calls that cost real money when made by reflex instead of analysis.
 
 | Tool | What it does | Live / install |
 |---|---|---|
-| **[The Ten Decisions](https://github.com/lailarallc/the-ten-decisions)** | The framework: ten operating decisions that cost a growing brand $1.4M–$2.3M a year. | [lailarallc.com/the-ten-decisions](https://lailarallc.com/the-ten-decisions) |
+| **[The Ten Decisions](https://github.com/lailarallc/the-ten-decisions)** | The framework: ten operating decisions a growing brand makes blind; at Cinderhaven, a fictional brand, the three its data can price cost $508K-$674K a year. | [lailarallc.com/the-ten-decisions](https://lailarallc.com/the-ten-decisions) |
 | **[The Question Engine](https://github.com/lailarallc/the-question-engine)** | The questions every specialty-food CEO asks, each answered in 30 seconds with a verdict, one chart, three numbers. | [ask.lailarallc.com](https://ask.lailarallc.com) |
 | **[Retail Velocity Decision Tool](https://github.com/lailarallc/retail-velocity-decision-tool)** | Eight decisions — shelf defense, production planning, promo ROI, expansion, pricing power — on a 1.2M-row dataset. | [velocity.lailarallc.com](https://velocity.lailarallc.com) |
 | **[The Cost of Saying Yes](https://github.com/lailarallc/cost-of-saying-yes)** | First-year economics of a major retailer launch. Cash trough, break-even month, CFO-grade export. | [launch-cost.lailarallc.com](https://launch-cost.lailarallc.com) |

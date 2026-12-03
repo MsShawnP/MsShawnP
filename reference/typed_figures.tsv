@@ -1,0 +1,6 @@
+# Figures this repo prints as text whose value is a canon key (plan U22). scripts/render_canon_figures.py checks
+# them in CI and restates them with --write. Columns: see that script.
+file	key	scale	spec	text
+README.md	trade.op_waste_annual.trailing_365d	1000	r10	~${}K/yr in recoverable
+README.md	shortship.total_cost.window_20230102_20260107	1000	.0f	${}K in
+README.md	deductions.cross_channel_total.all_time	1000000	.2f	${}M deduction backlog

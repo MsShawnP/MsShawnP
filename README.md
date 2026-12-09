@@ -1,30 +1,31 @@
 # Hey, I'm Shawn.
 
-I work where three things overlap: **data hygiene, process hygiene, and business intelligence.**
+I find the errors that pass every check. Then I fix the process that let them through.
 
-Most people treat those as separate problems. They aren't. A dashboard is only as honest as the
-records feeding it, and those records are only as clean as the process that produced them. Clean the
-data and skip the process, and you'll clean it again next quarter.
+That has been my work for 25 years: first in payouts and data pipelines, more recently in scored
+AI output. I'm the Principal Consultant at **[Lailara LLC](https://lailarallc.com)**: data hygiene
+and process hygiene for scored work, data pipelines and payouts.
 
-I'm the Principal Consultant at **[Lailara LLC](https://lailarallc.com)** — data hygiene and
-analytics for specialty food and CPG brands scaling into national retail. I find the money leaking
-through product data, deductions, and trade spend, and tell you exactly which field it's leaking from.
+I'm not a software engineer by training. I build the tool when the thing I need doesn't exist, and
+I publish it so other people can use it.
 
-I'm not a software engineer by training. Twenty-five years of operations and incentive-fulfillment
-work taught me to build the tool when the thing I need doesn't exist — and to publish it so other
-people can use it too.
+> **On the data:** every company in these tools is fictional and every figure is synthetic.
+> Cinderhaven Provisions, Galewick Climate Systems and Quellwood Provisions do not exist. None of
+> it is client data. The methods are real.
 
-**The tools below find the money: ~$380K/yr in recoverable deduction waste, $888K in
-three-year short-ship costs, a $1.35M deduction backlog, and a $6.7M gross-to-net gap —
-all traced to the field, form, or process that leaks it.** 45 public tools, 36 live in
-your browser right now, two on PyPI. No login, no demo request, no gate.
+---
 
-Everything below is grouped by the problem it solves.
+# Start here · AI auditing and human data operations
 
-> **On the numbers below:** every figure comes from a modeled dataset built to realistic
-> synthetic data shapes for each lane: CPG retail and panel data, channel-incentive
-> program data, and GA4-style web analytics data, not from client data. The failure modes are real — they are what I spent
-> twenty-five years handling in incentive fulfillment and operational data.
+**Who is wrong: the reviewer or the rule?** Two worked examples on sample data.
+
+| Example | What it shows | Live |
+|---|---|---|
+| **The reviewer audit** | Six simulated reviewers graded 240 AI answers. 97 of their 498 disagreements were over one unclear rule. The fault was in the rule, so the fix was to the rule. | [grading.lailarallc.com](https://grading.lailarallc.com) |
+| **The review operation** | A one-page weekly check catches a late review stage, tests three rival causes and measures how much of the recovery the fix can claim. | [operations.lailarallc.com](https://operations.lailarallc.com) |
+
+The rest of this page is open-source tools and worked examples, grouped by the problem each one
+solves. Most run in your browser. No login, no gate.
 
 ---
 
@@ -147,8 +148,8 @@ tracking data; these tools show both.
 
 ---
 
-Every tool above targets a failure mode I have spent twenty-five years dealing with in
-incentive fulfillment and operational data. If one of them describes your week, that's usually a good sign we should talk.
+I am open to remote contract roles in AI auditing and training, and in human data operations.
+If you hire for that work, start here: **[Ways to work with me](https://lailarallc.com/ways-to-work-with-me)**.
 
 **[lailarallc.com](https://lailarallc.com)** · [Selected work](https://lailarallc.com/work) ·
 [LinkedIn](https://www.linkedin.com/in/shawnphillipsdata) · shawn@lailarallc.com

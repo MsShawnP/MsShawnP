@@ -125,6 +125,7 @@ payouts from them.
 | Tool | What it does | Live / install |
 |---|---|---|
 | **[Payout Math](https://github.com/lailarallc/rebate-payout-validator)** | Every payout re-derived from the program's own published rules — $17,597 approved that never should have been, $7,336 earned and never paid, each line reproducible by hand. | [payoutmath.lailarallc.com](https://payoutmath.lailarallc.com) |
+| **[Reserve Math](https://github.com/lailarallc/rebate-accrual-audit)** | The rebate reserve finance booked, re-derived every quarter from the program's own published rules: $554,294 booked against $511,634 earned, $42,660 over-reserved at the year-end close, each gap traced to one driver. [Case study](https://lailarallc.com/work/reserve-math) | [reservemath.lailarallc.com](https://reservemath.lailarallc.com) |
 
 ---
 

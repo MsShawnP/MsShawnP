@@ -137,6 +137,7 @@ tracking data; these tools show both.
 | Tool | What it does | Live / install |
 |---|---|---|
 | **[Campaign Math](https://github.com/lailarallc/campaign-attribution-audit)** | Four transparent attribution rules on one synthetic GA4 quarter — 9 of 12 campaigns change rank with the rule, ROAS shown as a range, and the tracking-defect audit beside it, every number reproducible by hand. | [campaignmath.lailarallc.com](https://campaignmath.lailarallc.com) |
+| **[UTM Check](https://github.com/lailarallc/utm-tracking-preflight)** | Paste your campaign links before launch. See which ones GA4 will lose, and the one fix for each. | [utmcheck.lailarallc.com](https://utmcheck.lailarallc.com) |
 
 ---
 

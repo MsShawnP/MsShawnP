@@ -1,6 +1,6 @@
 # Hey, I'm Shawn.
 
-I find the errors that pass every check. Then I fix the process that let them through.
+Lailara LLC applies data and process hygiene to three areas: data operations, AI auditing and training, and business intelligence.
 
 That has been my work for 25 years: first in payouts and data pipelines, more recently in scored
 AI output. I'm the Principal Consultant at **[Lailara LLC](https://lailarallc.com)**: data hygiene

@@ -126,7 +126,7 @@ payouts from them.
 |---|---|---|
 | **[Payout Math](https://github.com/lailarallc/rebate-payout-validator)** | Every payout re-derived from the program's own published rules — $17,597 approved that never should have been, $7,336 earned and never paid, each line reproducible by hand. | [payoutmath.lailarallc.com](https://payoutmath.lailarallc.com) |
 | **[Reserve Math](https://github.com/lailarallc/rebate-accrual-audit)** | The rebate reserve finance booked, re-derived every quarter from the program's own published rules: $554,294 booked against $511,634 earned, $42,660 over-reserved at the year-end close, each gap traced to one driver. [Case study](https://lailarallc.com/work/reserve-math) | [reservemath.lailarallc.com](https://reservemath.lailarallc.com) |
-| **[Threshold Math](https://github.com/lailarallc/rebate-tier-simulator)** | Drag a rebate program's thresholds and rates and watch what it pays, and who sits one quarter short of the next tier: $396,508.76 under the program's published rules, matched to the cent by Payout Math and Reserve Math. [Case study](https://lailarallc.com/work/threshold-math) | [thresholdmath.lailarallc.com](https://thresholdmath.lailarallc.com) |
+| **[Threshold Math](https://github.com/lailarallc/rebate-tier-simulator)** | Drag a rebate program's thresholds and rates. Watch what it pays, and who sits one quarter short of the next tier: $396,508.76 under Galewick's published rules, matched to the cent by Payout Math and Reserve Math. [Case study](https://lailarallc.com/work/threshold-math) | [thresholdmath.lailarallc.com](https://thresholdmath.lailarallc.com) |
 
 ---
 

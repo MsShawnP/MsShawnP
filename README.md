@@ -41,7 +41,7 @@ solves. Most run in your browser. No login, no gate.
 | **[Product Data Health Audit](https://github.com/lailarallc/product-data-health-audit)** | Five artifacts from one R + Quarto pipeline: HTML report, executive tearsheet, dashboard, workbook, Shiny calculator. | [audit.lailarallc.com](https://audit.lailarallc.com) |
 | **[Data Differences Tool](https://github.com/lailarallc/data-differences-tool)** | Compare two tabular files: rows added, removed, modified, with before/after values. | [diff.lailarallc.com](https://diff.lailarallc.com) |
 | **[Dimension & Weight Integrity](https://github.com/lailarallc/dimension-weight-integrity)** | Catches the dim-weight defects behind freight chargebacks and compliance fines. | [dimensions.lailarallc.com](https://dimensions.lailarallc.com) |
-| **[Data Standards Cheat Sheet](https://github.com/lailarallc/data-standards-cheat-sheet)** | One-page reference on GTIN, GDSN, item-setup, and freight-class rules. Downloadable PDF. | — |
+| **[Data Standards Cheat Sheet](https://github.com/lailarallc/data-standards-cheat-sheet)** | One-page reference on GTIN, GDSN, item-setup, and freight-class rules. Downloadable PDF. | [lailarallc.com/standards](https://lailarallc.com/standards) |
 | **[Internal Data Anonymizer](https://github.com/lailarallc/internal-data-anonymizer)** | Column-by-column anonymization with deterministic mappings, format-preserving fakes, and reverse lookup. | — |
 
 ---
@@ -106,7 +106,7 @@ The calls that cost real money when made by reflex instead of analysis.
 |---|---|---|
 | **[The Ten Decisions](https://github.com/lailarallc/the-ten-decisions)** | The framework: ten operating decisions a growing brand makes blind; at Cinderhaven, a fictional brand, the three its data can price cost $508K-$674K a year. | [lailarallc.com/the-ten-decisions](https://lailarallc.com/the-ten-decisions) |
 | **[The Question Engine](https://github.com/lailarallc/the-question-engine)** | The questions every specialty-food CEO asks, each answered in 30 seconds with a verdict, one chart, three numbers. | [ask.lailarallc.com](https://ask.lailarallc.com) |
-| **[Retail Velocity Decision Tool](https://github.com/lailarallc/retail-velocity-decision-tool)** | Eight decisions — shelf defense, production planning, promo ROI, expansion, pricing power — on a 1.2M-row dataset. | [velocity.lailarallc.com](https://velocity.lailarallc.com) |
+| **[Retail Velocity Decision Tool](https://github.com/lailarallc/retail-velocity-decision-tool)** | Eight decisions — shelf defense, production planning, promo ROI, expansion, pricing power — on a 1.3M-row dataset. | [velocity.lailarallc.com](https://velocity.lailarallc.com) |
 | **[The Cost of Saying Yes](https://github.com/lailarallc/cost-of-saying-yes)** | First-year economics of a major retailer launch. Cash trough, break-even month, CFO-grade export. | [launch-cost.lailarallc.com](https://launch-cost.lailarallc.com) |
 | **[Short Ship Cost](https://github.com/lailarallc/short-ship-cost)** | Four cost dimensions of short-shipping, with buffer simulation and exportable PDF. | [shortships.lailarallc.com](https://shortships.lailarallc.com) |
 | **[Retailer Scorecard Renegotiation Simulator](https://github.com/lailarallc/retailer-scorecard-renegotiation-simulator)** | Cost-to-serve model you can renegotiate against. React + Python. | [retailer-scorecard.lailarallc.com](https://retailer-scorecard.lailarallc.com) |

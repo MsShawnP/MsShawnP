@@ -1,6 +1,6 @@
 # Hey, I'm Shawn.
 
-Lailara LLC works in three areas: data operations, data and process hygiene, and business intelligence.
+Lailara LLC applies over 25 years of experience to three areas: data operations, data and process hygiene, and business intelligence.
 
 That has been my work for 25 years: first in payouts and data pipelines, more recently in scored
 output. I'm the Principal Consultant at **[Lailara LLC](https://lailarallc.com)**: data hygiene

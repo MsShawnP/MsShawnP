@@ -4,6 +4,18 @@ Session-by-session state. For durable choices see DECISIONS.md; for the arc see 
 
 ---
 
+## 2026-12-24 23:51 — three lanes on the profile
+
+**What changed:** Three invoice process cases added under Data Operations. The headings now match the three lanes, and the opening, second paragraph, reviewer audit row and closing no longer mention AI (#6 to #10).
+
+**Why:** Owner rulings, 2026-12-24 (D8).
+
+**State:** Both figure checks pass. Every existing row was kept. Merged with [skip ci].
+
+**Next:** the GitHub account bio still says "AI auditing and human data operations"; the owner edits it in GitHub settings. "Over 25 years" and "25 years" sit in back-to-back paragraphs; the owner chose to leave it. Next review 2027-01-08.
+
+---
+
 ## 2026-12-18 — reference figures refreshed
 
 **What changed:** The reference figures are the 2026-12-03 copy, the Retail Velocity row says 1.3M rows, and the cheat sheet row has its link.

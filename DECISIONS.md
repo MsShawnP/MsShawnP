@@ -38,3 +38,12 @@ for after-the-fact review.
 - **Decision (owner):** merge the canon refresh and these notes. The reference figures are the 2026-12-03 copy (61 retired figures checked, was 41). CI now also runs `scripts/render_canon_figures.py`.
 - **Scope:** the figures README.md prints today that have a canon key: 16,917 deductions, the ~42% win rate, the 1.3M-row dataset. `reference/typed_figures.tsv` lists them. Figures with no key are in `reference/typed_unkeyed.tsv`: $508K, $674K, two-thirds.
 - **Why:** the older list named three figures the new opening no longer prints, so the check would have failed.
+
+### 2026-12-24 — D8. The profile follows the three lanes, with no AI in its copy.
+- **Decision (owner):** three lane headings, in this order: Data Operations, Data & Process Hygiene, Business Intelligence. Rebate payouts and campaign analytics are sub-groups of Business Intelligence. The opening line mirrors the Home page.
+- **Scope:** README.md: the opening line, second paragraph, section headings, lead lines, table rows and closing line.
+- **Why:** AI auditing is no longer on the site, and the profile should say what the site says.
+
+### 2026-12-24 — D9. The three invoice process rows link the live page only. [for owner review]
+- **Decision:** no repo link on those rows, the same as the other two Data Operations rows.
+- **Why:** a visitor cannot open those repos.

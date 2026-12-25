@@ -1,9 +1,9 @@
 # Hey, I'm Shawn.
 
-Lailara LLC applies data and process hygiene to three areas: data operations, AI auditing and training, and business intelligence.
+Lailara LLC works in three areas: data operations, data and process hygiene, and business intelligence.
 
 That has been my work for 25 years: first in payouts and data pipelines, more recently in scored
-AI output. I'm the Principal Consultant at **[Lailara LLC](https://lailarallc.com)**: data hygiene
+output. I'm the Principal Consultant at **[Lailara LLC](https://lailarallc.com)**: data hygiene
 and process hygiene for scored work, data pipelines and payouts.
 
 I'm not a software engineer by training. I build the tool when the thing I need doesn't exist, and
@@ -21,7 +21,7 @@ I publish it so other people can use it.
 
 | Example | What it shows | Live |
 |---|---|---|
-| **The reviewer audit** | Six simulated reviewers graded 240 AI answers. 97 of their 498 disagreements were over one unclear rule. The fault was in the rule, so the fix was to the rule. | [grading.lailarallc.com](https://grading.lailarallc.com) |
+| **The reviewer audit** | Six simulated reviewers graded 240 answers. 97 of their 498 disagreements were over one unclear rule. The fault was in the rule, so the fix was to the rule. | [grading.lailarallc.com](https://grading.lailarallc.com) |
 | **The review operation** | A one-page weekly check catches a late review stage, tests three rival causes and measures how much of the recovery the fix can claim. | [operations.lailarallc.com](https://operations.lailarallc.com) |
 | **Three Audits, One Batch** | I audited one synthetic batch of 1,200 supplier invoices before, during and after the work. 52 of its 96 errors came in from the suppliers, before anyone at the desk touched it. | [threeaudits.lailarallc.com](https://threeaudits.lailarallc.com) |
 | **Where Errors Get Caught** | All fifteen ways to place one or two checkpoints in a five-step invoice process, compared in hours. One checkpoint after match costs an estimated 89 hours a batch (80 to 97), against 165 for the end check it replaces. | [errorscaught.lailarallc.com](https://errorscaught.lailarallc.com) |
@@ -154,7 +154,7 @@ tracking data; these tools show both.
 
 ---
 
-I am open to remote contract roles in AI auditing and training, and in human data operations.
+I am open to remote contract roles in data operations.
 If you hire for that work, start here: **[Ways to work with me](https://lailarallc.com/ways-to-work-with-me)**.
 
 **[lailarallc.com](https://lailarallc.com)** · [Selected work](https://lailarallc.com/work) ·

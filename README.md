@@ -15,9 +15,9 @@ I publish it so other people can use it.
 
 ---
 
-# Start here · AI auditing and human data operations
+# Data Operations
 
-**Who is wrong: the reviewer or the rule?** Five worked examples on sample data.
+**Where does the work go wrong, and what catches it?** Five worked examples on sample data.
 
 | Example | What it shows | Live |
 |---|---|---|

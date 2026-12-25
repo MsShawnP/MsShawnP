@@ -17,12 +17,15 @@ I publish it so other people can use it.
 
 # Start here · AI auditing and human data operations
 
-**Who is wrong: the reviewer or the rule?** Two worked examples on sample data.
+**Who is wrong: the reviewer or the rule?** Five worked examples on sample data.
 
 | Example | What it shows | Live |
 |---|---|---|
 | **The reviewer audit** | Six simulated reviewers graded 240 AI answers. 97 of their 498 disagreements were over one unclear rule. The fault was in the rule, so the fix was to the rule. | [grading.lailarallc.com](https://grading.lailarallc.com) |
 | **The review operation** | A one-page weekly check catches a late review stage, tests three rival causes and measures how much of the recovery the fix can claim. | [operations.lailarallc.com](https://operations.lailarallc.com) |
+| **Three Audits, One Batch** | I audited one synthetic batch of 1,200 supplier invoices before, during and after the work. 52 of its 96 errors came in from the suppliers, before anyone at the desk touched it. | [threeaudits.lailarallc.com](https://threeaudits.lailarallc.com) |
+| **Where Errors Get Caught** | All fifteen ways to place one or two checkpoints in a five-step invoice process, compared in hours. One checkpoint after match costs an estimated 89 hours a batch (80 to 97), against 165 for the end check it replaces. | [errorscaught.lailarallc.com](https://errorscaught.lailarallc.com) |
+| **Review Sample Size** | Check 50 paid invoices at random, miss nothing, find nothing wrong, and about 6% could still be wrong. The sampling plan reviews 310 of 1,200 and cuts the errors left from an estimated 11 a batch (8 to 15) to 4 (2 to 6). | [samplesize.lailarallc.com](https://samplesize.lailarallc.com) |
 
 The rest of this page is open-source tools and worked examples, grouped by the problem each one
 solves. Most run in your browser. No login, no gate.
@@ -59,9 +62,6 @@ and hold the standard so the same defect doesn't come back.
 | **[OTIF Blind Spot](https://github.com/lailarallc/otif-blind-spot)** | Reconciles internal fill rate against what retailers actually received and quantifies the gap. | [otif.lailarallc.com](https://otif.lailarallc.com) |
 | **[Retail Readiness Scorecard](https://github.com/lailarallc/retail-readiness-scorecard)** | 12–18 adaptive questions across eight dimensions. Downloadable PDF verdict on launch readiness. | [lailarallc.com/scorecard](https://lailarallc.com/scorecard) |
 | **[Recall Blast Radius](https://github.com/lailarallc/recall-blast-radius)** | Lot-genealogy tracer that answers "how big is our recall?" in seconds. | [recall.lailarallc.com](https://recall.lailarallc.com) |
-| **Three Audits, One Batch** | I audited one synthetic batch of 1,200 supplier invoices before, during and after the work. 52 of its 96 errors came in from the suppliers, before anyone at the desk touched it. | [threeaudits.lailarallc.com](https://threeaudits.lailarallc.com) |
-| **Where Errors Get Caught** | All fifteen ways to place one or two checkpoints in a five-step invoice process, compared in hours. One checkpoint after match costs an estimated 89 hours a batch (80 to 97), against 165 for the end check it replaces. | [errorscaught.lailarallc.com](https://errorscaught.lailarallc.com) |
-| **Review Sample Size** | Check 50 paid invoices at random, miss nothing, find nothing wrong, and about 6% could still be wrong. The sampling plan reviews 310 of 1,200 and cuts the errors left from an estimated 11 a batch (8 to 15) to 4 (2 to 6). | [samplesize.lailarallc.com](https://samplesize.lailarallc.com) |
 | **[Product Master Data Model](https://github.com/lailarallc/product-master-data-model)** | The data model a product master should have — documented, contracted, running on Postgres + dbt. | [master.lailarallc.com](https://master.lailarallc.com) |
 | **[Cinderhaven Data Platform](https://github.com/lailarallc/cinderhaven-data-platform)** | The platform underneath it all — source-to-mart pipelines, quality testing, orchestration, lineage. Python · Postgres · dbt · Dagster. | — |
 

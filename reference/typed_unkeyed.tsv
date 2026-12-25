@@ -3,6 +3,6 @@
 # falls: give a figure a key (or stop printing it) and delete its row. listed=yes: the read map names it, and
 # U19 owes its key; listed=no: U22 works it down. Generated from the 2026-11-15 manifest pass.
 file_line	printed	exact_value	meaning	source	kind	listed
-README.md:107	$508K		low end, yearly cost of the three decisions the data can price	restates the-ten-decisions; exact not found in this repo	restatement	no
-README.md:107	$674K		high end, yearly cost of the three decisions the data can price	restates the-ten-decisions; exact not found in this repo	restatement	no
-README.md:78	two-thirds	64.5	share of deduction rows never disputed (10,906 of 16,917)	restates retailer-deduction-recovery; platform CINDERHAVEN_CANONICAL.md:404	restatement	no
+README.md:110	$508K		low end, yearly cost of the three decisions the data can price	restates the-ten-decisions; exact not found in this repo	restatement	no
+README.md:110	$674K		high end, yearly cost of the three decisions the data can price	restates the-ten-decisions; exact not found in this repo	restatement	no
+README.md:81	two-thirds	64.5	share of deduction rows never disputed (10,906 of 16,917)	restates retailer-deduction-recovery; platform CINDERHAVEN_CANONICAL.md:404	restatement	no

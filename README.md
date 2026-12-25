@@ -32,7 +32,9 @@ solves. Most run in your browser. No login, no gate.
 
 ---
 
-# 1 · Data hygiene
+# Data & Process Hygiene
+
+### Data hygiene
 
 **Is the data right?** Audits, profilers, and validators that tell you what's actually in the file.
 
@@ -47,9 +49,7 @@ solves. Most run in your browser. No login, no gate.
 | **[Data Standards Cheat Sheet](https://github.com/lailarallc/data-standards-cheat-sheet)** | One-page reference on GTIN, GDSN, item-setup, and freight-class rules. Downloadable PDF. | [lailarallc.com/standards](https://lailarallc.com/standards) |
 | **[Internal Data Anonymizer](https://github.com/lailarallc/internal-data-anonymizer)** | Column-by-column anonymization with deterministic mappings, format-preserving fakes, and reverse lookup. | — |
 
----
-
-# 2 · Process hygiene
+### Process hygiene
 
 **Will it still be right next quarter?** Catch it before it ships, reconcile what actually happened,
 and hold the standard so the same defect doesn't come back.
@@ -67,7 +67,7 @@ and hold the standard so the same defect doesn't come back.
 
 ---
 
-# 3 · Business intelligence
+# Business Intelligence
 
 **What should we do about it?** Once the data is right and stays right, these are the questions worth
 asking of it.
@@ -118,9 +118,7 @@ The calls that cost real money when made by reflex instead of analysis.
 | **[Competitive Shelf Intelligence](https://github.com/lailarallc/competitive-shelf-intelligence)** | Pricing, placement, and assortment tracked across retailers. | [competitive.lailarallc.com](https://competitive.lailarallc.com) |
 | **[Monday Morning Report](https://github.com/lailarallc/monday-morning-report)** | Three critical Monday numbers, tiered by growth stage. Python + openpyxl. | — |
 
----
-
-# 4 · Rebate & incentive payouts
+### Rebate & incentive payouts
 
 **Did we pay what the rules say?** Incentive programs pay against rules, and almost nobody re-derives the
 payouts from them.
@@ -131,9 +129,7 @@ payouts from them.
 | **[Reserve Math](https://github.com/lailarallc/rebate-accrual-audit)** | The rebate reserve finance booked, re-derived every quarter from the program's own published rules: $554,294 booked against $511,634 earned, $42,660 over-reserved at the year-end close, each gap traced to one driver. [Case study](https://lailarallc.com/work/reserve-math) | [reservemath.lailarallc.com](https://reservemath.lailarallc.com) |
 | **[Threshold Math](https://github.com/lailarallc/rebate-tier-simulator)** | Drag a rebate program's thresholds and rates. Watch what it pays, and who sits one quarter short of the next tier: $396,508.76 under Galewick's published rules, matched to the cent by Payout Math and Reserve Math. [Case study](https://lailarallc.com/work/threshold-math) | [thresholdmath.lailarallc.com](https://thresholdmath.lailarallc.com) |
 
----
-
-# 5 · Campaign & web analytics
+### Campaign & web analytics
 
 **Which campaigns actually worked?** Every return-on-spend figure rests on an attribution rule and on
 tracking data; these tools show both.

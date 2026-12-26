@@ -32,12 +32,11 @@ What you buy is the work itself, done on your data.
 
 # Data Operations
 
-**Where does the work go wrong, and what catches it?** Five worked examples on sample data.
+**Where does the work go wrong, and what catches it?** Four worked examples on sample data.
 
 | Example | What it shows | Live |
 |---|---|---|
-| **The reviewer audit** | Six simulated reviewers graded 240 answers. 97 of their 498 disagreements were over one unclear rule. The fault was in the rule, so the fix was to the rule. | [grading.lailarallc.com](https://grading.lailarallc.com) |
-| **The review operation** | A one-page weekly check catches a late review stage, tests three rival causes and measures how much of the recovery the fix can claim. | [operations.lailarallc.com](https://operations.lailarallc.com) |
+| **Running a Review Operation** | An invoice exceptions queue runs late. A one-page weekly check tests three rival causes, names an unclear rule and measures how much of the recovery the fix can claim. | [operations.lailarallc.com](https://operations.lailarallc.com) |
 | **Three Audits, One Batch** | I audited one synthetic batch of 1,200 supplier invoices before, during and after the work. 52 of its 96 errors came in from the suppliers, before anyone at the desk touched it. | [threeaudits.lailarallc.com](https://threeaudits.lailarallc.com) |
 | **Where Errors Get Caught** | All fifteen ways to place one or two checkpoints in a five-step invoice process, compared in hours. One checkpoint after match costs an estimated 89 hours a batch (80 to 97), against 165 for the end check it replaces. | [errorscaught.lailarallc.com](https://errorscaught.lailarallc.com) |
 | **Review Sample Size** | Check 50 paid invoices at random, miss nothing, find nothing wrong, and about 6% could still be wrong. The sampling plan reviews 310 of 1,200 and cuts the errors left from an estimated 11 a batch (8 to 15) to 4 (2 to 6). | [samplesize.lailarallc.com](https://samplesize.lailarallc.com) |

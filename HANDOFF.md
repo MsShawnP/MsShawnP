@@ -4,6 +4,14 @@ Session-by-session state. For durable choices see DECISIONS.md; for the arc see 
 
 ---
 
+## 2026-12-26 — opening and closing brought in line with the site
+
+**Did:** Replaced the opening with the site's buyer line, pitch, statement and four steps (Find, Clean, Lock In, Answer). Replaced the closing with the written-contact line. No tool row and no figure changed. Drift gate clean.
+
+**Next:** Two tool rows still name executive titles (The Question Engine, The Cost of Saying Yes); owner has not ruled. Next review 2027-01-08.
+
+---
+
 ## 2026-12-24 23:51 — three lanes on the profile
 
 **What changed:** Three invoice process cases added under Data Operations. The headings now match the three lanes, and the opening, second paragraph, reviewer audit row and closing no longer mention AI (#6 to #10).

@@ -1,13 +1,28 @@
 # Hey, I'm Shawn.
 
-Lailara LLC applies over 25 years of experience to three areas: data operations, data and process hygiene, and business intelligence.
+**For leaders of growing companies or departments.**
 
-That has been my work for 25 years: first in payouts and data pipelines, more recently in scored
-output. I'm the Principal Consultant at **[Lailara LLC](https://lailarallc.com)**: data hygiene
-and process hygiene for scored work, data pipelines and payouts.
+Some companies grow faster than their data hygiene and process hygiene can keep up. I apply over
+25 years of experience to get the work running on time, the records correct and the steps written
+down, so you can plan your next stage of growth on numbers you trust.
+
+I don't hand you a report and leave. I find where your operations pipeline is breaking, clean up
+the data it has damaged, and recommend the changes that lock the fix in, written down so any team
+can repeat it. Then I turn that clean data into answers you can plan on.
+
+| Step | What I do | What it means for you |
+|---|---|---|
+| **Find** | Where the operations pipeline is breaking | You stop guessing where the problem is. |
+| **Clean** | The data it has already damaged | The records you already have become usable. |
+| **Lock In** | The fix, written down so any team can repeat it | It stays fixed after I leave, and when your team changes. |
+| **Answer** | Your tough business questions, from clean data | You plan the next stage of growth on numbers you trust. |
+
+I'm the Principal Consultant at **[Lailara LLC](https://lailarallc.com)**, which works in three
+areas: data operations, data and process hygiene, and business intelligence.
 
 I'm not a software engineer by training. I build the tool when the thing I need doesn't exist, and
-I publish it so other people can use it.
+I publish it so other people can use it. The tools here are free worked examples of the method.
+What you buy is the work itself, done on your data.
 
 > **On the data:** every company in these tools is fictional and every figure is synthetic.
 > Cinderhaven Provisions, Galewick Climate Systems and Quellwood Provisions do not exist. None of
@@ -150,8 +165,9 @@ tracking data; these tools show both.
 
 ---
 
-I am open to remote contract roles in data operations.
-If you hire for that work, start here: **[Ways to work with me](https://lailarallc.com/ways-to-work-with-me)**.
+I do this work myself, remotely, on contract or by the project. Describe the problem in writing at
+**[lailarallc.com/contact](https://lailarallc.com/contact)**. I reply within one business day.
+More on how it works: **[Ways to work with me](https://lailarallc.com/ways-to-work-with-me)**.
 
 **[lailarallc.com](https://lailarallc.com)** · [Selected work](https://lailarallc.com/work) ·
 [LinkedIn](https://www.linkedin.com/in/shawnphillipsdata) · shawn@lailarallc.com

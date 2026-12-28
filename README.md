@@ -1,6 +1,6 @@
 # Hey, I'm Shawn.
 
-**For leaders of growing companies or departments.**
+**For leaders of growing companies.**
 
 Some companies grow faster than their data hygiene and process hygiene can keep up. I apply over
 25 years of experience to get the work running on time, the records correct and the steps written
